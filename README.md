@@ -10,4 +10,4 @@ Scrimba **Learn Git and GitHub** path.
 - `GIT-NOTES.md` — my Git & GitHub cheat sheet
 
 ## Run it
-Open `index.html` in a browser, or use the VSCode **Live Server** extension.
+Open `index.html` in a browser
