@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Business Card</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main class="card">
+        <img
+            class="card__avatar"
+            src="https://placehold.co/300x300/2e3440/eceff4?text=Photo"
+            alt="Profile photo"
+        />
+        <h1 class="card__name">Your Name</h1>
+        <p class="card__title">Frontend Developer</p>
+        <p class="card__site">yourwebsite.com</p>
+
+        <div class="card__buttons">
+            <a class="btn btn--email" href="mailto:you@example.com">Email</a>
+            <a class="btn btn--linkedin" href="#">LinkedIn</a>
+        </div>
+
+        <button id="theme-toggle" class="card__toggle" type="button">
+            🌙 Dark mode
+        </button>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>
